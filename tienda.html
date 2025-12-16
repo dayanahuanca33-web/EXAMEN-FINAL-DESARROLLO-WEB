@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINISO - Tienda</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<!-- NAVBAR-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-rosado">
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">MINISO</a>
+
+        <!-- BOTÓN RESPONSIVE -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- LINKS DEL MENÚ -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="tienda.html">Tienda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+
+                <!-- DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Más
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                        <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- CONTENIDO -->
+<div class="container my-5">
+
+    <h1 class="text-center mb-4">Nuestros Productos</h1>
+
+    <!-- TABS -->
+    <ul class="nav nav-tabs justify-content-center mb-4">
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ropa">Peluches</button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#belleza">
+                Belleza <span class="badge bg-warning text-dark ms-1">Novedad</span>
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+
+        <!-- = PELUCHES  -->
+        <div class="tab-pane fade show active" id="ropa">
+            <h3 class="mb-4">Categoría Juguetes</h3>
+
+            <div class="row g-4">
+
+                <!-- tarjeta 1 -->
+                <div class="col-md-4 d-flex">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2">Oferta -20%</span>
+                        <img src="imagen/PINGUINO.png" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Peluche de pingüino</h5>
+                            <p class="card-text">Diseño tierno y compacto, ideal para el uso diario.</p>
+
+                            <div class="mt-auto">
+                                <button class="btn btn-rosado me-2"
+                                    data-bs-toggle="tooltip"
+                                    title="Peluche suave, ideal para regalo">
+                                    Ver más
+                                </button>
+
+                                <button class="btn btn-secondary"
+                                    data-bs-toggle="popover"
+                                    data-bs-content="Envío gratis en compras mayores a $50">
+                                    Envío?
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- tarjeta 2 -->
+                <div class="col-md-4 d-flex">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2">Oferta -15%</span>
+                        <img src="imagen/KUROMI.png" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Peluche de Kuromi</h5>
+                            <p class="card-text">Suave, adorable y perfecto para abrazar.</p>
+
+                            <div class="mt-auto">
+                                <button class="btn btn-rosado me-2"
+                                    data-bs-toggle="tooltip"
+                                    title="Perfecto para abrazar">
+                                    Ver más
+                                </button>
+
+                                <button class="btn btn-secondary"
+                                    data-bs-toggle="popover"
+                                    data-bs-content="Envío gratis en compras mayores a $50">
+                                    Envío?
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- tarjeta 3 -->
+                <div class="col-md-4 d-flex">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2">Oferta -10%</span>
+                        <img src="imagen/CERDITO.png" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Peluche de cerdito</h5>
+                            <p class="card-text">Suave, tierno y perfecto para regalar.</p>
+
+                            <div class="mt-auto">
+                                <button class="btn btn-rosado me-2"
+                                    data-bs-toggle="tooltip"
+                                    title="Material suave y resistente">
+                                    Ver más
+                                </button>
+
+                                <button class="btn btn-secondary"
+                                    data-bs-toggle="popover"
+                                    data-bs-content="Envío gratis en compras mayores a $50">
+                                    Envío?
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!--  BELLEZA  -->
+        <div class="tab-pane fade" id="belleza">
+            <h3 class="mb-4">Categoría Belleza</h3>
+
+            <div class="row g-4">
+
+                <div class="col-md-4 d-flex">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-success position-absolute top-0 end-0 m-2">Nuevo</span>
+                        <img src="imagen/KIT BELEZA.png" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Kit de Belleza MINISO</h5>
+                            <p class="card-text">Kit con mascarillas, cremas y productos de cuidado personal.</p>
+                            <button class="btn btn-rosado mt-auto"
+                                data-bs-toggle="tooltip"
+                                title="Incluye varios productos">
+                                Ver más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-success position-absolute top-0 end-0 m-2">Nuevo</span>
+                        <img src="imagen/PERFUME.png" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Perfume MINISO</h5>
+                            <p class="card-text">Fragancias duraderas con diseño elegante y minimalista.</p>
+                            <button class="btn btn-rosado mt-auto"
+                                data-bs-toggle="tooltip"
+                                title="Fragancia dulce y duradera">
+                                Ver más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex">
+                    <div class="card h-100 position-relative">
+                        <span class="badge bg-success position-absolute top-0 end-0 m-2">Nuevo</span>
+                        <img src="imagen/LABIALES.png" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Labiales MINISO</h5>
+                            <p class="card-text">Labiales de larga duración en diferentes tonos.</p>
+                            <button class="btn btn-rosado mt-auto"
+                                data-bs-toggle="tooltip"
+                                title="Colores intensos y modernos">
+                                Ver más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER-->
+<footer class="bg-dark text-white mt-5">
+    <div class="container py-4">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">Curso de Diseño y Desarrollo Web</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <span class="me-3">Evaluación Integral Isil © 2025-II</span>
+                <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white me-2"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+</script>
+
+</body>
+</html>

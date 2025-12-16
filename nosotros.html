@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- CONFIGURACIÓN BÁSICA DEL DOCUMENTO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINISO - Nosotros</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- ESTILO PARA SCROLLSPY -->
+    <style>
+        .scrollspy-example {
+            position: relative;
+            height: 300px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-rosado">
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">MINISO</a>
+
+        <!-- BOTÓN RESPONSIVE -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- LINKS DEL MENÚ -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="tienda.html">Tienda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+
+                <!-- DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Más
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                        <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="container my-5">
+
+    <!-- TÍTULO -->
+    <h1 class="text-center mb-5">Nuestra Organización</h1>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <nav id="navbar-example3" class="h-100 flex-column align-items-stretch pe-4 border-end">
+
+                <nav class="nav nav-pills flex-column">
+                    <a class="nav-link active" href="#item-1"><i class="bi bi-clock-history"></i> Historia</a>
+                    <a class="nav-link" href="#item-2"><i class="bi bi-eye"></i> Visión</a>
+                    <a class="nav-link" href="#item-3"><i class="bi bi-lightbulb"></i> Filosofía</a>
+                </nav>
+
+                <!-- BOTÓN COLLAPSE -->
+                <button class="btn btn-rosado mt-4" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseExample">
+                    Leer más info
+                </button>
+
+                <!-- Leer mas -->
+                <div class="collapse mt-3" id="collapseExample">
+                    <div class="card card-body">
+                         En esta sección se muestra información adicional sobre la empresa.
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+
+        <!-- COLUMNA DERECHA: TEXTO -->
+        <div class="col-md-8">
+
+            <!-- CONTENEDOR SCROLLSPY -->
+            <div data-bs-spy="scroll"
+                 data-bs-target="#navbar-example3"
+                 data-bs-offset="0"
+                 class="scrollspy-example"
+                 tabindex="0">
+
+                <!-- HISTORIA -->
+                <h4 id="item-1"><i class="bi bi-clock-history"></i> Historia</h4>
+                <p>MINISO llegó a Perú en 2018, abriendo su primera tienda en Lima con el objetivo de ofrecer productos de calidad premium a precios accesibles. Desde entonces, nos hemos expandido por todo el país, llegando a ciudades como Arequipa, Trujillo y Cusco.</p>
+                <p>Nuestra marca se caracteriza por ofrecer productos de estilo de vida, belleza, accesorios y artículos para el hogar con diseños minimalistas y funcionales. Cada producto es cuidadosamente seleccionado para garantizar la mejor calidad y experiencia para nuestros clientes peruanos.</p>
+                <p>Hoy en día, MINISO Perú cuenta con más de 20 tiendas físicas y una plataforma online, siendo reconocida como una de las marcas favoritas de los jóvenes y familias peruanas que buscan productos de calidad a precios justos.</p>
+
+                <!-- VISIÓN -->
+                <h4 id="item-2"><i class="bi bi-eye"></i> Visión</h4>
+                <p>Nuestra visión es convertirnos en la marca de productos de estilo de vida más querida y confiable en Perú, ofreciendo productos de calidad premium que mejoren el día a día de nuestros clientes.</p>
+                <p>Aspiramos a expandir nuestra presencia en todo el territorio peruano, llegando a más ciudades y comunidades, siempre manteniendo nuestro compromiso con la calidad, la innovación y la accesibilidad.</p>
+
+                <!-- FILOSOFÍA -->
+                <h4 id="item-3"><i class="bi bi-lightbulb"></i> Filosofía</h4>
+                <p>En MINISO Perú creemos en el concepto de "calidad de vida simple". Nuestra filosofía se basa en ofrecer productos bien diseñados, funcionales y accesibles que agreguen valor a la vida cotidiana de las personas.</p>
+                <p>Trabajamos bajo tres principios fundamentales: diseño minimalista, calidad premium y precios justos. Cada producto que ofrecemos está pensado para mejorar la experiencia de nuestros clientes, desde accesorios hasta productos de belleza y cuidado personal.</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ACORDEÓN -->
+    <div class="row mt-5">
+        <div class="col-12">
+
+            <h2 class="mb-4">Preguntas Frecuentes</h2>
+
+            <div class="accordion" id="accordionExample">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne">
+                            ¿Dónde están ubicadas las tiendas MINISO en Perú?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show"
+                         data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            MINISO cuenta con tiendas en las principales ciudades del Perú, incluyendo Lima (en centros comerciales como Jockey Plaza, Megaplaza, Real Plaza), Arequipa, Trujillo y Cusco. Puedes encontrar la tienda más cercana visitando nuestra sección de contacto o siguiéndonos en redes sociales.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo">
+                            ¿Los productos de MINISO son originales?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse"
+                         data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Sí, todos nuestros productos son 100% originales y de calidad premium. MINISO trabaja directamente con fabricantes certificados para garantizar la calidad y autenticidad de cada artículo.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree">
+                            ¿Ofrecen envíos a todo el Perú?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse"
+                         data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Sí, realizamos envíos a nivel nacional. En compras mayores a S/ 100 el envío es gratuito dentro de Lima.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!--FOOTER-->
+<footer class="bg-dark text-white mt-5">
+    <div class="container py-4">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">Curso de Diseño y Desarrollo Web</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <span class="me-3">Evaluación Integral Isil © 2025-II</span>
+                <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white me-2"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

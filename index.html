@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINISO - Inicio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-rosado">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+            MINISO
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html">
+                        Nosotros
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="tienda.html">
+                        Tienda
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">
+                        Contacto
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Más
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="blog.html">
+                                Blog
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="noticias.html">
+                                Noticias
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CARRUSEL -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="imagen/harry potter.gif" class="d-block w-100" alt="MINISO">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>MINISO</h2>
+                <p>La vida es para divertirse</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="imagen/Bannerdeproductos.gif" class="d-block w-100" alt="Peanuts">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Diseños únicos</h2>
+                <p>Productos prácticos para el día a día.</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="imagen/productos.webp" class="d-block w-100" alt="Harry Potter">
+            <div class="carousel-caption d-none d-md-block">
+                <h2>Promociones</h2>
+                <p>Ofertas especiales en productos seleccionados.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+    </div>
+</div>
+
+<!-- CATEGORÍAS -->
+<div class="container my-5 main-content">
+    <h1 class="text-center mb-4 fw-bold">Nuestras Categorías</h1>
+    <p class="text-center text-muted mb-5">
+        Descubre nuestros productos pensados para tu día a día.
+    </p>
+
+    <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center p-4">
+                <i class="bi bi-gift display-4 text-rosado mb-3"></i>
+                <h3 class="card-title">Accesorios</h3>
+                <p class="card-text">
+                    Mochilas, carteras y artículos prácticos para complementar tu estilo.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center p-4">
+                <i class="bi bi-bag display-4 text-rosado mb-3"></i>
+                <h3 class="card-title">Belleza y cuidado</h3>
+                <p class="card-text">
+                    Productos básicos de cuidado personal para tu rutina diaria.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 text-center p-4">
+                <i class="bi bi-heart display-4 text-rosado mb-3"></i>
+                <h3 class="card-title">Estilo de vida</h3>
+                <p class="card-text">
+                    Artículos de organización y decoración para mejorar tus espacios.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white mt-5">
+    <div class="container py-4">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p class="mb-0">Curso de Diseño y Desarrollo Web</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+                <span class="me-3">Evaluación Integral Isil © 2025-II</span>
+                <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white me-2"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
